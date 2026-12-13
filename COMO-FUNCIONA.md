@@ -48,7 +48,7 @@ Repare que o tempo chegou **depois** da cena. Mensagens OSC soltas não têm ord
 Veja você mesmo, com o Synesthesia fechado:
 
 ```
-python ferramentas/osc.py escutar 20
+py ferramentas/osc.py escutar 20
 ```
 
 ## O efeito do Wire

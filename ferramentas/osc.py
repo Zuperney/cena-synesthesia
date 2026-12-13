@@ -1,9 +1,9 @@
 """Ferramenta de estudo: manda e escuta OSC sem instalar nada (so Python 3).
 
-  python osc.py enviar /controls/gradiente/cena/raw 4
-  python osc.py enviar /controls/gradiente/tempodacena/raw 2.5
-  python osc.py clipe 1 2              clica no clipe 2 da camada 1 do Arena
-  python osc.py escutar 20             mostra o que chega na porta 7001 por 20 s
+  py osc.py enviar /controls/gradiente/cena/raw 4
+  py osc.py enviar /controls/gradiente/tempodacena/raw 2.5
+  py osc.py clipe 1 2              clica no clipe 2 da camada 1 do Arena
+  py osc.py escutar 20             mostra o que chega na porta 7001 por 20 s
 
 ATENCAO: enquanto escuta, esta ferramenta pode roubar as mensagens do Synesthesia,
 porque os dois usam a mesma porta. Feche-a antes de tocar.

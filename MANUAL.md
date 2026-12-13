@@ -196,8 +196,10 @@ Ela também funciona sozinha, sem o Arena. Comece por **Visual Pronto**, que mon
 Para saber de que lado está o problema, mande o comando sem passar pelo Arena (precisa do Python 3):
 
 ```
-python ferramentas/osc.py enviar /controls/gradiente/cena/raw 4
+py ferramentas/osc.py enviar /controls/gradiente/cena/raw 4
 ```
+
+Rode na pasta do projeto. Se o Windows disser que o `py` não existe, instale o Python pelo [python.org](https://www.python.org/downloads/). Se aparecer "Python não foi encontrado", você digitou `python`: troque por `py`.
 
 Se a moldura mexer, o Synesthesia está certo e o problema está no Arena. Se não mexer, é o contrário.
 
