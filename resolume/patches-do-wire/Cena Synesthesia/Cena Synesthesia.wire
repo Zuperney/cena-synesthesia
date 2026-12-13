@@ -1,0 +1,1486 @@
+{
+ "formatVersion": {
+  "major": 1,
+  "minor": 1,
+  "patch": 0
+ },
+ "patch": {
+  "connections": [
+   {
+    "from": [
+     2,
+     "output"
+    ],
+    "to": [
+     7,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     7,
+     "output0"
+    ],
+    "to": [
+     8,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     3,
+     "output"
+    ],
+    "to": [
+     9,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     9,
+     "output0"
+    ],
+    "to": [
+     10,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     4,
+     "output"
+    ],
+    "to": [
+     11,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     11,
+     "output0"
+    ],
+    "to": [
+     12,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     3,
+     "output"
+    ],
+    "to": [
+     13,
+     "parameter1"
+    ]
+   },
+   {
+    "from": [
+     13,
+     "osc"
+    ],
+    "to": [
+     5,
+     "input"
+    ]
+   },
+   {
+    "from": [
+     6,
+     "play"
+    ],
+    "to": [
+     13,
+     "write"
+    ]
+   },
+   {
+    "from": [
+     10,
+     "output0"
+    ],
+    "to": [
+     13,
+     "write"
+    ]
+   },
+   {
+    "from": [
+     2,
+     "output"
+    ],
+    "to": [
+     14,
+     "parameter1"
+    ]
+   },
+   {
+    "from": [
+     14,
+     "osc"
+    ],
+    "to": [
+     5,
+     "input"
+    ]
+   },
+   {
+    "from": [
+     6,
+     "play"
+    ],
+    "to": [
+     14,
+     "write"
+    ]
+   },
+   {
+    "from": [
+     8,
+     "output0"
+    ],
+    "to": [
+     14,
+     "write"
+    ]
+   },
+   {
+    "from": [
+     4,
+     "output"
+    ],
+    "to": [
+     15,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     15,
+     "output0"
+    ],
+    "to": [
+     16,
+     "selection"
+    ]
+   },
+   {
+    "from": [
+     6,
+     "play"
+    ],
+    "to": [
+     16,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     12,
+     "output0"
+    ],
+    "to": [
+     16,
+     "input0"
+    ]
+   },
+   {
+    "from": [
+     4,
+     "output"
+    ],
+    "to": [
+     17,
+     "parameter1"
+    ]
+   },
+   {
+    "from": [
+     17,
+     "osc"
+    ],
+    "to": [
+     5,
+     "input"
+    ]
+   },
+   {
+    "from": [
+     16,
+     "output"
+    ],
+    "to": [
+     17,
+     "write"
+    ]
+   },
+   {
+    "from": [
+     18,
+     "output"
+    ],
+    "to": [
+     19,
+     "input"
+    ]
+   }
+  ],
+  "inputOrder": {
+   "groups": {},
+   "roots": [
+    {
+     "node": 2
+    },
+    {
+     "node": 3
+    },
+    {
+     "node": 4
+    }
+   ]
+  },
+  "meta": {
+   "author": "",
+   "category": "source",
+   "deploymentTarget": {
+    "branch": "unknown",
+    "name": "Wire",
+    "version": {
+     "major": 7,
+     "minor": 25,
+     "patch": 0
+    }
+   },
+   "description": "Dispara uma cena no Synesthesia por OSC quando o clipe toca",
+   "displayName": "Cena Synesthesia",
+   "identifier": "2f6c9a10-7b3e-4d52-9c1a-6e0d4b8f7a21",
+   "licenseName": "",
+   "mail": "",
+   "originalTarget": {
+    "branch": "master",
+    "name": "Wire",
+    "version": {
+     "major": 7,
+     "minor": 28,
+     "patch": 0
+    }
+   },
+   "quality": 32856,
+   "resolution": {
+    "height": 1080,
+    "width": 1920
+   },
+   "saveTarget": {
+    "branch": "master",
+    "name": "Wire",
+    "version": {
+     "major": 7,
+     "minor": 28,
+     "patch": 0
+    }
+   },
+   "thumbnail": "",
+   "url": "",
+   "vendor": ""
+  },
+  "nextNodeId": 20,
+  "nodes": {
+   "2": {
+    "attributes": {
+     "flow": {
+      "type": "flow",
+      "value": "signal"
+     },
+     "has-max": {
+      "type": "bool",
+      "value": true
+     },
+     "has-min": {
+      "type": "bool",
+      "value": true
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "max": {
+      "type": "integer",
+      "value": 8
+     },
+     "min": {
+      "type": "integer",
+      "value": 0
+     },
+     "options-count": {
+      "type": "integer",
+      "value": 9
+     },
+     "unit": {
+      "type": "integer",
+      "value": 0
+     },
+     "widget": {
+      "type": "integer",
+      "value": 1
+     },
+     "option0-label": {
+      "type": "string",
+      "value": "Nenhuma"
+     },
+     "option0-value": {
+      "type": "integer",
+      "value": 0
+     },
+     "option1-label": {
+      "type": "string",
+      "value": "Vídeo Cheio"
+     },
+     "option1-value": {
+      "type": "integer",
+      "value": 1
+     },
+     "option2-label": {
+      "type": "string",
+      "value": "Entra a Moldura"
+     },
+     "option2-value": {
+      "type": "integer",
+      "value": 2
+     },
+     "option3-label": {
+      "type": "string",
+      "value": "Moldura no Centro"
+     },
+     "option3-value": {
+      "type": "integer",
+      "value": 3
+     },
+     "option4-label": {
+      "type": "string",
+      "value": "Vídeo à Direita"
+     },
+     "option4-value": {
+      "type": "integer",
+      "value": 4
+     },
+     "option5-label": {
+      "type": "string",
+      "value": "Vídeo à Esquerda"
+     },
+     "option5-value": {
+      "type": "integer",
+      "value": 5
+     },
+     "option6-label": {
+      "type": "string",
+      "value": "Vertical no Centro"
+     },
+     "option6-value": {
+      "type": "integer",
+      "value": 6
+     },
+     "option7-label": {
+      "type": "string",
+      "value": "Canto de Baixo"
+     },
+     "option7-value": {
+      "type": "integer",
+      "value": 7
+     },
+     "option8-label": {
+      "type": "string",
+      "value": "Vídeo Sai"
+     },
+     "option8-value": {
+      "type": "integer",
+      "value": 8
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 130,
+     "x": 0,
+     "y": 0
+    },
+    "class": {
+     "id": "77697265-2649-4abb-b38f-4e1005183415",
+     "version": 3
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input": {
+      "type": "integer",
+      "value": 2
+     }
+    },
+    "hidden": [
+     "input",
+     "instances",
+     "flow",
+     "has-min",
+     "min",
+     "has-max",
+     "max",
+     "options-count",
+     "widget",
+     "unit",
+     "option0-label",
+     "option0-value",
+     "option1-label",
+     "option1-value",
+     "option2-label",
+     "option2-value",
+     "option3-label",
+     "option3-value",
+     "option4-label",
+     "option4-value",
+     "option5-label",
+     "option5-value",
+     "option6-label",
+     "option6-value",
+     "option7-label",
+     "option7-value",
+     "option8-label",
+     "option8-value"
+    ],
+    "name": "Cena",
+    "thumbnail_visible": true
+   },
+   "3": {
+    "attributes": {
+     "flow": {
+      "type": "flow",
+      "value": "signal"
+     },
+     "has-max": {
+      "type": "bool",
+      "value": true
+     },
+     "has-min": {
+      "type": "bool",
+      "value": true
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "max": {
+      "type": "float",
+      "value": 6
+     },
+     "min": {
+      "type": "float",
+      "value": 0.1
+     },
+     "options-count": {
+      "type": "integer",
+      "value": 0
+     },
+     "unit": {
+      "type": "integer",
+      "value": 2
+     },
+     "widget": {
+      "type": "integer",
+      "value": 0
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 130,
+     "x": 0,
+     "y": 150
+    },
+    "class": {
+     "id": "77697265-D235-4A6A-B661-02ABE55C72FF",
+     "version": 4
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input": {
+      "type": "float",
+      "value": 1.2
+     }
+    },
+    "hidden": [
+     "input",
+     "instances",
+     "flow",
+     "has-min",
+     "min",
+     "has-max",
+     "max",
+     "options-count",
+     "widget",
+     "unit"
+    ],
+    "name": "Tempo",
+    "thumbnail_visible": true
+   },
+   "4": {
+    "attributes": {
+     "flow": {
+      "type": "flow",
+      "value": "signal"
+     },
+     "has-max": {
+      "type": "bool",
+      "value": true
+     },
+     "has-min": {
+      "type": "bool",
+      "value": true
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "max": {
+      "type": "integer",
+      "value": 24
+     },
+     "min": {
+      "type": "integer",
+      "value": -1
+     },
+     "options-count": {
+      "type": "integer",
+      "value": 26
+     },
+     "unit": {
+      "type": "integer",
+      "value": 0
+     },
+     "widget": {
+      "type": "integer",
+      "value": 1
+     },
+     "option0-label": {
+      "type": "string",
+      "value": "Não Mexer"
+     },
+     "option0-value": {
+      "type": "integer",
+      "value": -1
+     },
+     "option1-label": {
+      "type": "string",
+      "value": "Palco"
+     },
+     "option1-value": {
+      "type": "integer",
+      "value": 0
+     },
+     "option2-label": {
+      "type": "string",
+      "value": "Pôr do Sol"
+     },
+     "option2-value": {
+      "type": "integer",
+      "value": 1
+     },
+     "option3-label": {
+      "type": "string",
+      "value": "Aurora"
+     },
+     "option3-value": {
+      "type": "integer",
+      "value": 2
+     },
+     "option4-label": {
+      "type": "string",
+      "value": "Oceano"
+     },
+     "option4-value": {
+      "type": "integer",
+      "value": 3
+     },
+     "option5-label": {
+      "type": "string",
+      "value": "Violeta Neon"
+     },
+     "option5-value": {
+      "type": "integer",
+      "value": 4
+     },
+     "option6-label": {
+      "type": "string",
+      "value": "Fogo"
+     },
+     "option6-value": {
+      "type": "integer",
+      "value": 5
+     },
+     "option7-label": {
+      "type": "string",
+      "value": "Tropical"
+     },
+     "option7-value": {
+      "type": "integer",
+      "value": 6
+     },
+     "option8-label": {
+      "type": "string",
+      "value": "Arco-íris"
+     },
+     "option8-value": {
+      "type": "integer",
+      "value": 7
+     },
+     "option9-label": {
+      "type": "string",
+      "value": "Ciano e Coral"
+     },
+     "option9-value": {
+      "type": "integer",
+      "value": 8
+     },
+     "option10-label": {
+      "type": "string",
+      "value": "Ouro"
+     },
+     "option10-value": {
+      "type": "integer",
+      "value": 9
+     },
+     "option11-label": {
+      "type": "string",
+      "value": "Gelo"
+     },
+     "option11-value": {
+      "type": "integer",
+      "value": 10
+     },
+     "option12-label": {
+      "type": "string",
+      "value": "Preto e Branco"
+     },
+     "option12-value": {
+      "type": "integer",
+      "value": 11
+     },
+     "option13-label": {
+      "type": "string",
+      "value": "Meia-Noite · escura"
+     },
+     "option13-value": {
+      "type": "integer",
+      "value": 12
+     },
+     "option14-label": {
+      "type": "string",
+      "value": "Vinho · escura"
+     },
+     "option14-value": {
+      "type": "integer",
+      "value": 13
+     },
+     "option15-label": {
+      "type": "string",
+      "value": "Brasa · escura"
+     },
+     "option15-value": {
+      "type": "integer",
+      "value": 14
+     },
+     "option16-label": {
+      "type": "string",
+      "value": "Floresta · escura"
+     },
+     "option16-value": {
+      "type": "integer",
+      "value": 15
+     },
+     "option17-label": {
+      "type": "string",
+      "value": "Abissal · escura"
+     },
+     "option17-value": {
+      "type": "integer",
+      "value": 16
+     },
+     "option18-label": {
+      "type": "string",
+      "value": "Grafite · escura"
+     },
+     "option18-value": {
+      "type": "integer",
+      "value": 17
+     },
+     "option19-label": {
+      "type": "string",
+      "value": "Dourado · escura"
+     },
+     "option19-value": {
+      "type": "integer",
+      "value": 18
+     },
+     "option20-label": {
+      "type": "string",
+      "value": "Nuvem · clara"
+     },
+     "option20-value": {
+      "type": "integer",
+      "value": 19
+     },
+     "option21-label": {
+      "type": "string",
+      "value": "Lavanda · clara"
+     },
+     "option21-value": {
+      "type": "integer",
+      "value": 20
+     },
+     "option22-label": {
+      "type": "string",
+      "value": "Menta · clara"
+     },
+     "option22-value": {
+      "type": "integer",
+      "value": 21
+     },
+     "option23-label": {
+      "type": "string",
+      "value": "Pêssego · clara"
+     },
+     "option23-value": {
+      "type": "integer",
+      "value": 22
+     },
+     "option24-label": {
+      "type": "string",
+      "value": "Sorvete · clara"
+     },
+     "option24-value": {
+      "type": "integer",
+      "value": 23
+     },
+     "option25-label": {
+      "type": "string",
+      "value": "Amanhecer · clara"
+     },
+     "option25-value": {
+      "type": "integer",
+      "value": 24
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 130,
+     "x": 0,
+     "y": 300
+    },
+    "class": {
+     "id": "77697265-2649-4abb-b38f-4e1005183415",
+     "version": 3
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input": {
+      "type": "integer",
+      "value": -1
+     }
+    },
+    "hidden": [
+     "input",
+     "instances",
+     "flow",
+     "has-min",
+     "min",
+     "has-max",
+     "max",
+     "options-count",
+     "widget",
+     "unit",
+     "option0-label",
+     "option0-value",
+     "option1-label",
+     "option1-value",
+     "option2-label",
+     "option2-value",
+     "option3-label",
+     "option3-value",
+     "option4-label",
+     "option4-value",
+     "option5-label",
+     "option5-value",
+     "option6-label",
+     "option6-value",
+     "option7-label",
+     "option7-value",
+     "option8-label",
+     "option8-value",
+     "option9-label",
+     "option9-value",
+     "option10-label",
+     "option10-value",
+     "option11-label",
+     "option11-value",
+     "option12-label",
+     "option12-value",
+     "option13-label",
+     "option13-value",
+     "option14-label",
+     "option14-value",
+     "option15-label",
+     "option15-value",
+     "option16-label",
+     "option16-value",
+     "option17-label",
+     "option17-value",
+     "option18-label",
+     "option18-value",
+     "option19-label",
+     "option19-value",
+     "option20-label",
+     "option20-value",
+     "option21-label",
+     "option21-value",
+     "option22-label",
+     "option22-value",
+     "option23-label",
+     "option23-value",
+     "option24-label",
+     "option24-value",
+     "option25-label",
+     "option25-value"
+    ],
+    "name": "Paleta",
+    "thumbnail_visible": true
+   },
+   "5": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 132,
+     "x": 1000,
+     "y": 150
+    },
+    "class": {
+     "id": "77697265-5b59-4fd5-b374-c7ca941ce21e",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input": {
+      "type": "osc",
+      "value": null
+     }
+    },
+    "hidden": [
+     "instances"
+    ],
+    "name": "OSC Out",
+    "thumbnail_visible": true
+   },
+   "6": {
+    "attributes": {},
+    "bounds": {
+     "height": 130,
+     "width": 195,
+     "x": 0,
+     "y": 500
+    },
+    "class": {
+     "id": "77697265-6811-4C1F-B896-FDAB8BB6ED26",
+     "version": 0
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {},
+    "hidden": [],
+    "name": "Transport Play",
+    "thumbnail_visible": true
+   },
+   "7": {
+    "attributes": {
+     "input0-type": {
+      "type": "type",
+      "value": "integer"
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 30,
+     "width": 195,
+     "x": 250,
+     "y": 0
+    },
+    "class": {
+     "id": "77697265-E6B2-4921-9FF4-CB3A0A78697D",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "integer",
+      "value": 0
+     }
+    },
+    "hidden": [
+     "input0-type",
+     "instances"
+    ],
+    "name": "On Change",
+    "thumbnail_visible": true
+   },
+   "8": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 58,
+     "width": 195,
+     "x": 450,
+     "y": 0
+    },
+    "class": {
+     "id": "77697265-69d4-4a91-8d4e-21a342c9a121",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "instances"
+    ],
+    "name": "Mudou",
+    "thumbnail_visible": true
+   },
+   "9": {
+    "attributes": {
+     "input0-type": {
+      "type": "type",
+      "value": "float"
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 30,
+     "width": 195,
+     "x": 250,
+     "y": 150
+    },
+    "class": {
+     "id": "77697265-E6B2-4921-9FF4-CB3A0A78697D",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "float",
+      "value": 0
+     }
+    },
+    "hidden": [
+     "input0-type",
+     "instances"
+    ],
+    "name": "On Change",
+    "thumbnail_visible": true
+   },
+   "10": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 58,
+     "width": 195,
+     "x": 450,
+     "y": 150
+    },
+    "class": {
+     "id": "77697265-69d4-4a91-8d4e-21a342c9a121",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "instances"
+    ],
+    "name": "Mudou",
+    "thumbnail_visible": true
+   },
+   "11": {
+    "attributes": {
+     "input0-type": {
+      "type": "type",
+      "value": "integer"
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 30,
+     "width": 195,
+     "x": 250,
+     "y": 300
+    },
+    "class": {
+     "id": "77697265-E6B2-4921-9FF4-CB3A0A78697D",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "integer",
+      "value": 0
+     }
+    },
+    "hidden": [
+     "input0-type",
+     "instances"
+    ],
+    "name": "On Change",
+    "thumbnail_visible": true
+   },
+   "12": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 58,
+     "width": 195,
+     "x": 450,
+     "y": 300
+    },
+    "class": {
+     "id": "77697265-69d4-4a91-8d4e-21a342c9a121",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "instances"
+    ],
+    "name": "Mudou",
+    "thumbnail_visible": true
+   },
+   "13": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-number": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-type1": {
+      "type": "type",
+      "value": "float"
+     }
+    },
+    "bounds": {
+     "height": 106,
+     "width": 195,
+     "x": 750,
+     "y": 150
+    },
+    "class": {
+     "id": "77697265-8B96-4D66-BF59-C726226F8F9C",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "address": {
+      "type": "string",
+      "value": "/controls/gradiente/tempodacena/raw"
+     },
+     "parameter1": {
+      "type": "float",
+      "value": 0
+     },
+     "write": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "parameter-number",
+     "parameter-type1",
+     "instances"
+    ],
+    "name": "tempodacena",
+    "thumbnail_visible": true
+   },
+   "14": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-number": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-type1": {
+      "type": "type",
+      "value": "integer"
+     }
+    },
+    "bounds": {
+     "height": 106,
+     "width": 195,
+     "x": 750,
+     "y": 0
+    },
+    "class": {
+     "id": "77697265-8B96-4D66-BF59-C726226F8F9C",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "address": {
+      "type": "string",
+      "value": "/controls/gradiente/cena/raw"
+     },
+     "parameter1": {
+      "type": "integer",
+      "value": 0
+     },
+     "write": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "parameter-number",
+     "parameter-type1",
+     "instances"
+    ],
+    "name": "cena",
+    "thumbnail_visible": true
+   },
+   "15": {
+    "attributes": {
+     "flow": {
+      "type": "flow",
+      "value": "signal"
+     },
+     "input0-dimensions": {
+      "type": "integer",
+      "value": 1
+     },
+     "input0-type": {
+      "type": "type",
+      "value": "float"
+     },
+     "input1-dimensions": {
+      "type": "integer",
+      "value": 1
+     },
+     "input1-type": {
+      "type": "type",
+      "value": "float"
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 195,
+     "x": 250,
+     "y": 450
+    },
+    "class": {
+     "id": "77697265-3A24-4EF8-A45E-AFFB4358D7CF",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "float",
+      "value": 0
+     },
+     "input1": {
+      "type": "float",
+      "value": -0.5
+     }
+    },
+    "hidden": [
+     "input0-type",
+     "input1-type",
+     "flow",
+     "input0-dimensions",
+     "input1-dimensions"
+    ],
+    "name": "Greater",
+    "thumbnail_visible": true
+   },
+   "16": {
+    "attributes": {
+     "flow": {
+      "type": "flow",
+      "value": "event"
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "selection-type": {
+      "type": "type",
+      "value": "bool"
+     },
+     "type": {
+      "type": "type",
+      "value": "trigger"
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 195,
+     "x": 500,
+     "y": 450
+    },
+    "class": {
+     "id": "77697265-6899-4A9C-82AB-949716033440",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input0": {
+      "type": "trigger",
+      "value": null
+     },
+     "input1": {
+      "type": "trigger",
+      "value": null
+     },
+     "selection": {
+      "type": "bool",
+      "value": false
+     }
+    },
+    "hidden": [
+     "selection-type",
+     "type",
+     "flow",
+     "instances"
+    ],
+    "name": "So Se Escolhida",
+    "thumbnail_visible": true
+   },
+   "17": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-number": {
+      "type": "integer",
+      "value": 1
+     },
+     "parameter-type1": {
+      "type": "type",
+      "value": "integer"
+     }
+    },
+    "bounds": {
+     "height": 106,
+     "width": 195,
+     "x": 750,
+     "y": 300
+    },
+    "class": {
+     "id": "77697265-8B96-4D66-BF59-C726226F8F9C",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "address": {
+      "type": "string",
+      "value": "/controls/gradiente/paleta/raw"
+     },
+     "parameter1": {
+      "type": "integer",
+      "value": 0
+     },
+     "write": {
+      "type": "trigger",
+      "value": null
+     }
+    },
+    "hidden": [
+     "parameter-number",
+     "parameter-type1",
+     "instances"
+    ],
+    "name": "paleta",
+    "thumbnail_visible": true
+   },
+   "18": {
+    "attributes": {
+     "bitdepth": {
+      "type": "integer",
+      "value": 0
+     },
+     "instances": {
+      "type": "integer",
+      "value": 1
+     },
+     "resolution-absolute": {
+      "type": "float2",
+      "value": [
+       1920,
+       1080
+      ]
+     },
+     "resolution-mode": {
+      "type": "integer",
+      "value": 0
+     },
+     "resolution-relative": {
+      "type": "float2",
+      "value": [
+       1,
+       1
+      ]
+     }
+    },
+    "bounds": {
+     "height": 58,
+     "width": 195,
+     "x": 750,
+     "y": 600
+    },
+    "class": {
+     "id": "77697265-E8EC-4F1B-901A-CFFC104D3B07",
+     "version": 2
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "bypass": {
+      "type": "bool",
+      "value": false
+     },
+     "color": {
+      "type": "color",
+      "value": [
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    "hidden": [
+     "instances",
+     "bypass",
+     "bitdepth",
+     "resolution-absolute",
+     "resolution-relative",
+     "resolution-mode"
+    ],
+    "name": "Transparente",
+    "thumbnail_visible": true
+   },
+   "19": {
+    "attributes": {
+     "instances": {
+      "type": "integer",
+      "value": 1
+     }
+    },
+    "bounds": {
+     "height": 82,
+     "width": 132,
+     "x": 1000,
+     "y": 600
+    },
+    "class": {
+     "id": "77697265-BEEA-4D38-8EE5-0EBA4CBD0AEE",
+     "version": 1
+    },
+    "clock": "video",
+    "color": "ff02bbff",
+    "constants": {
+     "input": {
+      "type": "texture2d",
+      "value": null
+     }
+    },
+    "hidden": [
+     "instances"
+    ],
+    "name": "Saída",
+    "thumbnail_visible": true
+   }
+  },
+  "ui": {
+   "camera": {
+    "x": 300,
+    "y": 200,
+    "zoom": 1
+   },
+   "selection": []
+  }
+ },
+ "ui": {
+  "audio": {
+   "routing": {
+    "in": {},
+    "out": []
+   }
+  },
+  "transport": {
+   "bpm": 120,
+   "time-signature": [
+    4,
+    4
+   ]
+  }
+ }
+}

@@ -1,0 +1,121 @@
+/*{
+ "DESCRIPTION": "Relevo de linhas brilhantes em movimento",
+ "CREDIT": "",
+ "ISFVSN": "2",
+ "CATEGORIES": [
+  "Generator"
+ ],
+ "INPUTS": [
+  {
+   "TYPE": "float",
+   "NAME": "linhas",
+   "LABEL": "Linhas",
+   "DEFAULT": 26.0,
+   "MIN": 6.0,
+   "MAX": 40.0
+  },
+  {
+   "TYPE": "float",
+   "NAME": "altura",
+   "LABEL": "Altura",
+   "DEFAULT": 100.0,
+   "MIN": 0.0,
+   "MAX": 200.0
+  },
+  {
+   "TYPE": "float",
+   "NAME": "brilho",
+   "LABEL": "Brilho",
+   "DEFAULT": 100.0,
+   "MIN": 0.0,
+   "MAX": 200.0
+  },
+  {
+   "TYPE": "color",
+   "NAME": "cor1",
+   "LABEL": "Cor da Frente",
+   "DEFAULT": [
+    1.0,
+    0.702,
+    0.2784,
+    1.0
+   ]
+  },
+  {
+   "TYPE": "color",
+   "NAME": "cor2",
+   "LABEL": "Cor do Fundo",
+   "DEFAULT": [
+    1.0,
+    0.2392,
+    0.4314,
+    1.0
+   ]
+  },
+  {
+   "TYPE": "color",
+   "NAME": "fundo",
+   "LABEL": "Fundo",
+   "DEFAULT": [
+    0.0275,
+    0.0157,
+    0.0392,
+    1.0
+   ]
+  },
+  {
+   "TYPE": "float",
+   "NAME": "relogio",
+   "LABEL": "Relogio",
+   "DEFAULT": 0.0,
+   "MIN": 0.0,
+   "MAX": 1.0
+  }
+ ]
+}*/
+
+// Ondas de Luz: um relevo feito de linhas brilhantes, uma na frente da outra.
+// O tempo anda em circulo dentro do ruido; por isso o loop nao tem emenda.
+const float TAU = 6.28318530718;
+
+float acaso(vec3 p) { return fract(sin(dot(p, vec3(127.1, 311.7, 74.7))) * 43758.5453); }
+float ruido(vec3 p) {
+    vec3 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
+    vec4 a = vec4(acaso(i), acaso(i + vec3(1, 0, 0)), acaso(i + vec3(0, 1, 0)), acaso(i + vec3(1, 1, 0)));
+    i.z += 1.0;
+    vec4 b = vec4(acaso(i), acaso(i + vec3(1, 0, 0)), acaso(i + vec3(0, 1, 0)), acaso(i + vec3(1, 1, 0)));
+    a = mix(a, b, f.z);
+    return mix(mix(a.x, a.y, f.x), mix(a.z, a.w, f.x), f.y);
+}
+
+void main() {
+    vec2 tela = RENDERSIZE.xy;
+    float x = (isf_FragNormCoord.x - 0.5) * tela.x / tela.y, y = isf_FragNormCoord.y;
+    vec2 volta = 1.6 * vec2(cos(relogio * TAU), sin(relogio * TAU));
+    float n = floor(linhas + 0.5), px = 1.0 / tela.y;
+    vec3 c = fundo.rgb;
+
+    // De tras para a frente: cada onda apaga o que esta atras dela
+    for (int k = 0; k < 40; k++) {
+        float i = float(k);
+        if (i >= n) break;
+        float t = i / max(n - 1.0, 1.0);                 // 0 no horizonte, 1 perto da camera
+        float base = mix(0.70, 0.02, t * t * 0.55 + t * 0.45);
+        float zoom = mix(3.4, 1.15, t);
+        float r = ruido(vec3(x * zoom + 7.0 + volta.x, i * 0.21 + volta.y, 3.0))
+                + 0.45 * ruido(vec3(x * zoom * 2.3 - volta.y, i * 0.34, 9.0 + volta.x));
+        float centro = exp(-x * x * 1.5);                // o relevo cresce no meio da tela
+        float alto = base + (r - 0.62) * altura * 0.01 * mix(0.16, 0.42, t) * (0.35 + 0.65 * centro);
+        float d = y - alto;
+        float largo = px * mix(1.1, 2.6, t);
+        c *= 1.0 - smoothstep(largo, -largo, d) * 0.93;
+        vec3 tom = mix(cor2.rgb, cor1.rgb, t);
+        float forca = mix(0.40, 1.0, t) * (0.45 + 0.75 * centro);
+        float linha = smoothstep(largo * 1.7, 0.0, abs(d));
+        c += (tom * linha * 1.15 + vec3(1.0) * linha * linha * 0.30) * forca * brilho * 0.01;
+        c += tom * exp(-abs(d) * mix(70.0, 28.0, t)) * 0.13 * forca * brilho * 0.01;
+    }
+    c = 1.0 - exp(-c * 1.35);
+    c += (acaso(vec3(gl_FragCoord.xy, 1.0)) - 0.5) / 255.0;
+    gl_FragColor = vec4(clamp(c, 0.0, 1.0), 1.0);
+}
